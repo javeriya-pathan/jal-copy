@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JAL - perfume brand</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+  <style>
+    *{
+      margin: 0%;
+      padding: 0%;
+    }
+
+    .container {
+      width: 100%;
+      height: 100vh;
+
+    }
+
+    .logo {
+      left: 5px;
+
+
+
+
+    }
+
+    .nav a {
+      position: relative;
+      bottom: 90px;
+      display: inline-block;
+      left: 30%;
+      margin: 30px;
+      color: antiquewhite;
+      text-decoration: none;
+      font-size: 20px;
+    }
+
+
+
+    body {
+      background-color: black;
+    }
+
+
+    .logo img {
+      position: relative;
+      border-radius: 10%;
+
+      background-color: black;
+
+    }
+
+    .video {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+
+    }
+
+    .video video {
+      position: relative;
+      bottom: 84px;
+      object-fit: cover;
+
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: :linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8));
+      z-index: 1;
+
+    }
+
+    .contain {
+      position: absolute;
+      top: 1500px;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      z-index: 2;
+      text-align: center;
+      background: rgba(189, 188, 188, 0.34);
+      backdrop-filter: blur(8px);
+      padding: 20px;
+      border-radius: 15px;
+    }
+
+    .overlay .contain button {
+      background: lightgray;
+      padding: 10px 25px;
+      font-size: 16px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background: lightgray;
+    }
+
+
+
+
+
+
+
+    .jal-footer {
+      background-color: #111;
+      color: #f5f5f5;
+      font-family: 'Poppins', sans-serif;
+      padding-top: 3rem;
+      position: relative;
+      top: 1700px;
+    }
+
+
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 2rem;
+    }
+
+
+    .footer-brand h2 {
+      font-size: 2rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      color: #B49565;
+    }
+
+    .footer-brand p {
+      margin: 0.5rem 0;
+    }
+
+    .footer-tagline {
+      font-style: italic;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+
+
+    .footer-links h3,
+    .footer-contact h3 {
+      color: #B49565;
+      margin-bottom: 1rem;
+    }
+
+
+    .footer-links ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-links ul li {
+      margin: 0.5rem 0;
+    }
+
+    .footer-links ul li a {
+      color: #f5f5f5;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links ul li a:hover {
+      color: #B49565;
+    }
+
+
+    .footer-contact p {
+      margin: 0.4rem 0;
+    }
+
+
+    .social-icons a {
+      margin-right: 0.5rem;
+      display: inline-block;
+    }
+
+    .social-icons img {
+      width: 24px;
+      height: 24px;
+      filter: brightness(0) invert(1);
+      transition: 0.3s ease;
+    }
+
+    .social-icons img:hover {
+      filter: brightness(0) invert(0.7) sepia(1) hue-rotate(20deg);
+    }
+
+
+    .footer-bottom {
+      background-color: #0a0a0a;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.85rem;
+      color: #aaa;
+      margin-top: 2rem;
+    }
+
+    hr {
+      color: antiquewhite;
+      position: relative;
+      translate: 20px 1400px;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="logo">
+      <img src="logo.jfif" width="100px">
+    </div>
+    <div class="nav">
+      <a id="a1" href="../jal - Copy/home.html">Home </a>
+      <a id="a2" href="../jal - Copy/About.html">About </a>
+      <a id="a3" href="../jal - Copy/Products.html">Products </a>
+      <a id="a4" href="../jal - Copy/Contact.html">Contact </a>
+    </div>
+
+
+    <div class="video">
+
+
+      <video src="VIDEO.mp4" width="1251px" autoplay loop muted></video>
+
+
+
+
+    </div>
+    <div class="overlay">
+      <div class="contain">
+
+        <h1> Elegance in Every Drop</h1>
+        <a href="Products.html"><button> Shop Now</button></a>
+      </div>
+
+      <footer class="jal-footer">
+        <div class="footer-container">
+
+
+          <div class="footer-brand">
+            <h2>JAL</h2>
+            <p>Elegance in Every Drop</p>
+            <p class="footer-tagline">Where Luxury Meets Labor – With Intelligence.</p>
+          </div>
+
+
+          <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="home.html">Home</a></li>
+              <li><a href="products.html">Shop</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+
+          <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>Email: support@jalperfume.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <div class="social-icons">
+              <a href="#"><img src="https://cdn-icons-png.flaticon.com/128/1051/1051309.png" alt="Facebook"></a>
+              <a href="#"><img src="https://cdn-icons-png.flaticon.com/128/1400/1400829.png" alt="Instagram"></a>
+              <a href="#"><img src="https://cdn-icons-png.flaticon.com/128/5968/5968830.png" alt="Twitter"></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 JAL Perfumes. All Rights Reserved.</p>
+        </div>
+      </footer>
+
+
+      <hr>
+</body>
+
+</html>

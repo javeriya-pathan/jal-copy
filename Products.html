@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAL-Product</title>
+    <style>
+        body {
+            background-color: black;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .con {
+            width: 100%;
+            height: 100vh;
+            margin: 0%;
+            padding: 0%;
+
+        }
+
+        .logo {
+            background-color: black;
+            height: 130px;
+        }
+
+        .logo img {
+            position: relative;
+            border-radius: 10%;
+            top: 12px;
+            left: 5px;
+        }
+
+        .nav a {
+            position: relative;
+            bottom: 90px;
+            display: inline-block;
+            left: 30%;
+            margin: 30px;
+            color: antiquewhite;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        hr {
+            color: azure;
+            position: relative;
+            bottom: 100px;
+        }
+        body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0f0f0f;
+  color: #f8f8f8;
+}
+
+.header {
+  text-align: center;
+  padding: 3rem 1rem 2rem;
+  background-color: #1a1a1a;
+  position: relative;
+  bottom: 140px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #B49565;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-top: 0.5rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2,  1fr);
+  gap: 2rem;
+  padding: 3rem 2rem;
+  box-shadow: 2px 2px 10px #B49565;
+}
+
+.product-card {
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+   box-shadow: 2px 2px 10px #B49565;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.05);
+}
+
+.product-card img {
+ position: relative;
+ right: 90px;
+ top: 130px;
+ align-items: center;
+ border-radius: 30px;
+ box-shadow: 2px 2px 4px #B49565;
+
+
+}
+
+.product-card h2 {
+  font-size: 1.4rem;
+  margin: 1rem;
+  color: #e6b400;
+}
+
+.product-card p {
+  font-size: 1rem;
+  margin: 0 1rem 1rem;
+  color: #ccc;
+  position: relative;
+  top: 90px;
+  right: 70px;
+}
+
+.product-card a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #1a1a1a;
+  color: #888;
+  font-size: 0.9rem;
+}
+.f{
+    position: relative;
+    bottom: 104px;
+}
+.f h1{
+    position: relative;
+    bottom: 450px;
+    left: 700px;
+}
+.discovery-set {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(to bottom, #807e7b, #886835);
+  margin-bottom: 4rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+ 
+}
+
+.discovery-set h2 {
+  font-size: 2rem;
+  color: #3e2f14;
+  margin-bottom: 0.5rem;
+}
+
+.discovery-set .tagline {
+  font-size: 1.2rem;
+  color: #6f5e40;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.discovery-set img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.discovery-set .description {
+  font-size: 1rem;
+  color: #444;
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+}
+
+.discovery-set .btn-shop {
+  background-color: #d4af37;
+  color: #fff;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 2rem;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  position: relative;
+  top:100px;
+  right:160%;
+}
+
+.discovery-set .btn-shop:hover {
+  background-color: #bfa232;
+}
+    </style>
+</head>
+
+<body>
+    <div class="con">
+        <div class="logo">
+            <img src="logo.jfif" width="100px">
+        </div>
+        <div class="nav">
+            <a id="a1" href="home.html">Home </a>
+            <a id="a2" href="About.html">About </a>
+            <a id="a3" href="Products.html">Products </a>
+            <a id="a4" href="Contact.html">Contact </a>
+            <hr>
+
+<div class="f">
+    <video src="v.mp4" width="1251px" autoplay loop muted></video>
+    <h1> “Elegance in Every Drop.” <br>
+                    — Let your scent speak before you do.</h1>
+</div>
+  <header class="header">
+    <h1>JAL – Elegance in Every Drop</h1>
+    <p class="tagline">Explore our Signature Perfume Collection</p>
+  </header>
+
+  <section class="product-grid">
+    <div class="product-card">
+      <a href="noire.html">
+        <img src="noirbg.jpeg" width="350px" alt="JAL Noire" />
+        <h2>Noire</h2>
+        <p>Deep. Mysterious. Magnetic.</p>
+      </a>
+    </div>
+
+    <div class="product-card">
+      <a href="lumiere.html">
+        <img src="whitebg.jpeg" width="350px" alt="JAL Lumière" />
+        <h2>Lumière</h2>
+        <p>Soft glow of elegance and light.</p>
+      </a>
+    </div>
+
+    <div class="product-card">
+      <a href="amara.html">
+        <img src="goldbg.jpeg" width="350px" alt="JAL Amara" />
+        <h2>Amara</h2>
+        <p>Gracefully floral with modern warmth.</p>
+      </a>
+    </div>
+
+    <div class="product-card">
+      <a href="mistral.html">
+        <img src="bluebg.jpeg" width="350px" alt="JAL Mistral" />
+        <h2>Mistral</h2>
+        <p>Fresh. Masculine. Bold.</p>
+      </a>
+    </div>
+
+    <div class="product-card">
+      <a href="eclat.html">
+        <img src="rosebg.jpeg"  width="350px" alt="JAL Éclat" />
+        <h2>Éclat</h2>
+        <p>Sparkling energy and timeless sophistication.</p>
+      </a>
+    </div>
+  </section>
+  <section class="discovery-set">
+  <h2>Explore the Essence of JAL</h2>
+  <p class="tagline">Miniature Discovery Set – 5 × 15ml</p>
+  <img src="gift.jpeg" alt="JAL Miniature Discovery Set">
+  <p class="description">
+    Discover the full range of JAL luxury fragrances in one elegant set. From fresh to floral, bold to radiant – experience them all.
+  </p>
+  <a href="checkout.html"><button class="btn-shop" >Shop Now discovery-set</button></a>
+</section>
+
+  <footer class="footer">
+    <p>&copy; 2025 JAL. All rights reserved. Elegance in Every Drop.</p>
+  </footer>
+
+
+</body>
+
+</html>

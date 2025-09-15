@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAL-About</title>
+    <style>
+        body {
+            background-color: black;
+        }
+
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">* {
+            margin: 0%;
+            padding: 0%;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        .container {
+            width: 100%;
+            height: 100vh;
+
+        }
+
+        .logo {
+            background-color: black;
+            height: 130px;
+        }
+
+        .logo img {
+            position: relative;
+            border-radius: 10%;
+            top: 12px;
+            left: 5px;
+
+
+
+
+        }
+
+        .nav a {
+            position: relative;
+            bottom: 90px;
+            display: inline-block;
+            left: 30%;
+            margin: 30px;
+            color: antiquewhite;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        hr {
+            color: azure;
+            position: relative;
+            bottom: 100px;
+        }
+
+        .video h1 {
+            color: whitesmoke;
+            position: relative;
+            bottom: 500px;
+            text-align: end;
+            right: 40px;
+            font-family: serif;
+
+        }
+
+        .jal_about #meet {
+            color: #B49565;
+            text-align: center;
+            position: relative;
+            bottom: 20px;
+        }
+
+        .jal_about #tagline {
+            color: #B49565;
+            text-align: center;
+            position: relative;
+            bottom: 20px;
+        }
+
+
+        .jal_about #a {
+            color: whitesmoke;
+            font-size: 20px;
+        }
+
+        .jal_about #a strong {
+            color: #B49565;
+        }
+
+        .usp p {
+            color: whitesmoke;
+        }
+
+        .usp p b {
+            font-size: 20px;
+        }
+
+        .usp #p1 b {
+            color: #B49565;
+            font-size: 25px;
+        }
+
+        .usp #col {
+            color: whitesmoke;
+        }
+
+        .usp #col b {
+            font-size: 25px;
+            color: #B49565;
+
+        }
+
+        .fullabout {
+            border: 2px solid #B49565;
+            padding: 30px;
+            height: 1890px;
+
+
+        }
+
+        .usp #col #s1 {
+            color: #B49565;
+        }
+
+        .usp #col #s2 {
+            color: #B49565;
+        }
+
+        .usp #col #s3 {
+            color: #B49565;
+        }
+
+        .usp #col #s4 {
+            color: #B49565;
+        }
+
+        .usp #col #s5 {
+            color: #B49565;
+        }
+
+        .usp #col #s6 {
+            color: #B49565;
+        }
+
+        .usp #col #s7 {
+            color: #B49565;
+        }
+
+        .usp p #col2 {
+            color: whitesmoke;
+        }
+
+        .usp p #b1 {
+            color: #B49565;
+            font-size: 25px;
+        }
+
+        .usp #col3 #Ingredients {
+            color: #B49565;
+            font-size: 25px;
+        }
+
+        .usp #col4 #Caution {
+            color: #B49565;
+            font-size: 25px;
+        }
+
+        .usp #col5 #used {
+            color: #B49565;
+            font-size: 25px;
+        }
+
+        .usp #col6 #Shelf {
+            color: #B49565;
+            font-size: 25px;
+        }
+
+        .usp #col7 #skin {
+            color: #B49565;
+            font-size: 25px;
+        }
+       
+    
+.jal-footer {
+  background-color: #111;
+  color: #f5f5f5; 
+  font-family: 'Poppins', sans-serif;
+  padding-top: 3rem;
+  position: relative;
+  top: 100px;
+}
+
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 2rem;
+}
+
+
+.footer-brand h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color:#B49565; 
+}
+
+.footer-brand p {
+  margin: 0.5rem 0;
+}
+
+.footer-tagline {
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+
+.footer-links h3,
+.footer-contact h3 {
+  color:#B49565;
+  margin-bottom: 1rem;
+}
+
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin: 0.5rem 0;
+}
+
+.footer-links ul li a {
+  color: #f5f5f5;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+  color: #B49565;
+}
+
+.footer-contact p {
+  margin: 0.4rem 0;
+}
+
+
+.social-icons a {
+  margin-right: 0.5rem;
+  display: inline-block;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1); 
+  transition: 0.3s ease;
+}
+
+.social-icons img:hover {
+  filter: brightness(0) invert(0.7) sepia(1) hue-rotate(20deg);
+}
+
+
+.footer-bottom {
+  background-color: #0a0a0a;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-top: 2rem;
+}
+    </style>
+</head>
+
+<body>
+    <div class="con">
+        <div class="logo">
+            <img src="logo.jfif" width="100px">
+        </div>
+        <div class="nav">
+            <a id="a1" href="home.html">Home </a>
+            <a id="a2" href="About.html">About </a>
+            <a id="a3" href="Products.html">Products </a>
+            <a id="a4" href="Contact.html">Contact </a>
+            <hr>
+
+            <div class="video">
+                <video src="v.mp4" width="1251px" autoplay loop muted></video>
+                <h1> “Elegance in Every Drop.” <br>
+                    — Let your scent speak before you do.</h1>
+            </div>
+        </div>
+        <div class="fullabout">
+           
+            <div class="jal_about">
+                <h1 id="meet"> Meet Jal</h1>
+                <h2 id="tagline">Elegance in Every Drop</h2>
+                <p id="a"> <strong>JAL</strong> is not just a perfume.
+                    It’s a celebration of elegance, identity, and purity — captured in every drop.
+                    We believe that fragrance is a silent storyteller, and each of our perfumes is crafted to express
+                    emotion,
+                    character, and style without saying a word.</p>
+            </div>
+            <br>
+            <br>
+            <div class="usp">
+                <p id="p1"><strong>🌿<b>What Makes Us Unique</b></strong><br><br>
+                    <br>
+                    > 💧 100% Alcohol-Free – Gentle on your skin, long-lasting on your soul.
+                    <br>
+                    >🌍 Skin-Safe, Earth-Conscious – Cruelty-free and crafted with care.
+                    <br>
+                    >🖤 Bold & Elegant Design – Each bottle is a luxury statement.
+                    <br>
+                    > Our All Collections are Unisex.
+
+                </p><br> <br>
+                <p id="col">
+                    <b>🌸 Our Collection</b><br> <br>
+
+                    > From the soft<strong id="s1"> elegance of Lumière</strong> to<strong id="s2"> the bold mystery of
+                        Noire</strong>, JAL offers a fragrance for every mood:<br>
+                    <br>
+                    <strong id="s3">Éclat</strong> – Radiant, fresh, and confident<br>
+
+                    <strong id="s4">Noire</strong> – Dark, divine, unforgettable<br>
+
+                    <strong id="s5">Lumière</strong> – Light floral aura<br>
+
+                    <strong id="s6">amara</strong> – Sweetly powerful<br>
+
+                    <strong id="s7"> Mistral</strong> – Breezy, calm luxury
+                </p>
+                <br>
+                <br>
+                <p id="col2">
+                    <b id="b1">🧴 Legal & Product Information for JAL Perfumes</b><br> <br>
+
+                    🌿 Alcohol Content:<br><br>
+
+                    <u>0% – Alcohol-Free Formula</u><br>
+                    All JAL perfumes are completely free from alcohol, making them gentle on the skin, non-drying, and
+                    suitable for all skin types — including sensitive skin.
+                    Ideal for daily use, even in hot climates..
+                </p><br><br>
+                <p id="col3">
+                    <strong id="Ingredients">🌸 Ingredients:</strong><br><br>
+
+                    >Aqua (Purified Water)<br>
+
+                    >Essential Oils<br>
+
+                    >Natural Fragrance Compounds<br>
+
+                    >Botanical Extracts<br>
+
+                    >Organic Solubilizers (for lasting scent)<br>
+                </p><br><br>
+                <p id="col4">
+                    <strong id="Caution"> ⚠️ Caution:</strong><br><br>
+
+                    > For external use only.<br>
+
+                    > Avoid spraying into eyes or on broken/irritated skin.<br>
+
+                    > Keep away from direct flames or heat.<br>
+
+                    > Keep out of reach of children.<br>
+                </p><br><br>
+                <p id="col5">
+
+                    <strong id="used">Usage Directions:</strong><br><br>
+
+                    > Spray gently on pulse points such as:<br>
+
+                    >Wrists<br>
+
+                    >Neckline<br>
+
+                    > Behind ears<br>
+
+                    > Inner elbows<br>
+
+
+                    >Let the fragrance absorb naturally into your skin — do not rub.
+                </p><br><br>
+                <p id="col6">
+
+                    <strong id="Shelf">Shelf Life:</strong><br><br>
+
+                    >Best before <b>36 months (3 years)</b> from the date of manufacture,<br> <u>which is clearly
+                        mentioned on every box.</u><br>
+                </p><br><br>
+                <p id="col7">
+                    <strong id="skin">Skin-Friendly Promise:</strong><br><br>
+
+                    >No Alcohol<br>
+
+                    >No Parabens<br>
+
+                    >No Artificial Coloring<br>
+
+                    >Dermatologically Safe<br>
+
+                    >Halal-Friendly<br>
+
+                    >Cruelty-Free<br>
+                </p><br><br>
+                
+           <footer class="jal-footer">
+  <div class="footer-container">
+    
+    <!-- Brand Info -->
+    <div class="footer-brand">
+      <h2>JAL</h2>
+      <p>Elegance in Every Drop</p>
+      <p class="footer-tagline">Where Luxury Meets Labor – With Intelligence.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <p>Email: support@jalperfume.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <div class="social-icons">
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/128/1051/1051309.png" alt="Facebook"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/128/1400/1400829.png" alt="Instagram"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/128/5968/5968830.png" alt="Twitter"></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <p>&copy; 2025 JAL Perfumes. All Rights Reserved.</p>
+  </div>
+</footer>
+        </div>
+
+    </div>
+</body>
+
+</html>
